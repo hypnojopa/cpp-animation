@@ -4,22 +4,21 @@
 using namespace std;
 int main(int argc, const char* args[]) {
     if(argc != 2) {
-        return - 1;
-    }
-    const char firstLetter = ' ';
+        return -1;
+    };
     const char *text = args[1];
     size_t size = strlen(text);
-    char temp[size + 1];
-    temp[size] = '\0';
-    memset(temp, ' ', size);
+    char animation[size + 1];
+    animation[size] = '\0';
+    memset(animation, ' ', size);
     printf("\x1b[2J");
     for(int i = 0; i < size; i++) {
-        for(int j = firstLetter; j <= text[i]; j++) {
-            temp[i] = (char)j;
+        for(char j = 32; j <= text[i]; j++) {
+            animation[i] = (char)j;
             printf("\x1b[H");
-            printf("%s", temp);
+            printf("%s", animation);
             fflush(stdout);
-            usleep(5000);
+            usleep(3000);
         }
     }
     cout<<endl;
