@@ -4,10 +4,10 @@ Cool animation на потеху великим умам👍
 # Применение
 1. Скомпилировать👍
 ```shell 
-$ g++ main.cpp -lncurses -o main
+$ g++ anim.cpp -lncurses -o anim
 ```
 2. Запустить👍
 ```shell 
-$ ./main "Any text"
+$ ./anim "Any text"
 ```
 3. Готово, наблюдайте и наслаждайтесь👍
